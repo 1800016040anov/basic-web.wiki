@@ -11,4 +11,11 @@ SMBIOS Version : 2.7 <br>
 System Directory : C:\WINDOWS\system32 <br>
 Installed Physical Memory (RAM)	2,00 GB <br>
 
+## langkah-langkah untuk melakukan instaalasi nodejs pada sistem operasi komputer anda : 
+1. buka link berikut https://nodejs.org/en/download/ <br>
+2. kemudian download sesuai dengan os yang anda gunakan <br>
+3. lakukan proses instalasi software yang telah anda download <br>
+4. buka cmd lalu klik nodejs v untuk mengechek instalasi node js dan npm -v untuk mengecek instalasi dan versi dari npm <br>
+
+
 
