@@ -1,0 +1,14 @@
+# **instalasi Node JS pada ubuntu versi 18**
+## ulasan mengenai node js : 
+node js merupakan sebuah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam sintaks bajasa pemograman javascirpt. bila selama ini kita mengenal javascript sebagai bahasa pemograman yang berjalan di sisi client/browser saja, maka node.js ada untuk melengkapi peran javascript sehingga juga berlaku sebagai bajasa pemohraman yang berjalan di sisi serber seperti hal PHP,Ruby,Perl dan sebagainya, yang lebih menarik adalah nodejs memilik pustaka https sendiri sehingga kita tidak memerlukan nginx atau apache lagi.
+## ekosistem sistem operasi perangkat saya 
+OS Name	: Microsoft Windows 8.1 Single Language with Bing
+Version	6.3.9600 Build 9600
+OS Manufacturer	: Microsoft Corporation
+System Type : X86-based PC
+Processor : Intel(R) Atom(TM) CPU  Z3735F @ 1.33GHz, 1329 Mhz, 4 Core(s), 4 Logical Processor(s)
+SMBIOS Version : 2.7
+System Directory : C:\WINDOWS\system32
+Installed Physical Memory (RAM)	2,00 GB
+
+
