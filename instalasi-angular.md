@@ -26,3 +26,4 @@ https://user-images.githubusercontent.com/62321882/77831030-39932d80-715f-11ea-8
 8. setelah di remote push dengan command git push -u origin master <br>
 9. kemudian anda akan diminta untuk login <br>
 10. dan selesai
+https://user-images.githubusercontent.com/62321882/77832058-cb059e00-7165-11ea-9fb9-e409a2104194.png
