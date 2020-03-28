@@ -16,5 +16,6 @@ perlu diperhatikan cmd tidak boleh ditutup agar dapat menjalankan aplikasinya <b
 3. kemudian untuk menabahkan halaman utama klik pada folder app lalu new file lalu ikuti sesuai dengan perintah tugaas di clashroom
 https://user-images.githubusercontent.com/62321882/77831030-39932d80-715f-11ea-86e1-9521e403aef0.png
 # cara updload repository
-
-
+1. klik kanan pada project yang telah kita buat tadi lalu pilih git bash here
+2. selanjutnya lakukan inisialisasi dulu dengan comand git init lalu tekan enter <br>
+3.setelah itu cek statusnya 
