@@ -22,5 +22,7 @@ https://user-images.githubusercontent.com/62321882/77831030-39932d80-715f-11ea-8
 4.setelah itu file yanng belum di add di add dulu dengan command git add. (menunjukkan bahwa memasukkan semua yang belum).
 5.setelah itu di cek lagi <br>
 6. setelah itu commit pesan -m "terserah" <br>
-7. kemudian di git remote
-
+7. kemudian di git remote add origin kemudian clone repository teman teman https://github.com/1800016040anov/tekwebuad_-1800016040-.git <br>
+8. setelah di remote push dengan command git push -u origin master <br>
+9. kemudian anda akan diminta untuk login <br>
+10. dan selesai
