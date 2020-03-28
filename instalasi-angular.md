@@ -18,4 +18,9 @@ https://user-images.githubusercontent.com/62321882/77831030-39932d80-715f-11ea-8
 # cara updload repository
 1. klik kanan pada project yang telah kita buat tadi lalu pilih git bash here
 2. selanjutnya lakukan inisialisasi dulu dengan comand git init lalu tekan enter <br>
-3.setelah itu cek statusnya 
+3.setelah itu cek statusnya  dengan git status <br>
+4.setelah itu file yanng belum di add di add dulu dengan command git add. (menunjukkan bahwa memasukkan semua yang belum).
+5.setelah itu di cek lagi <br>
+6. setelah itu commit pesan -m "terserah" <br>
+7. kemudian di git remote
+
